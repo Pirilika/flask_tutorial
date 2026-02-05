@@ -46,7 +46,7 @@ def register():
 def login():
     if request.method == 'POST':
         username = request.form['username']
-        password = request.form['pssword']
+        password = request.form['password']
         db = get_db()
         error = None
         user = db.execute(
